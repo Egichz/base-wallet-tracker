@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base Wallet Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Inline Base-like logo (no external links) -->
+    <svg width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="Base logo"
+         style="margin-bottom:15px;filter:drop-shadow(0 0 8px #3ba0ff)">
+      <!-- blue circle -->
+      <circle cx="40" cy="40" r="40" fill="#3ba0ff"/>
+      <!-- inner cutout to match dark theme -->
+      <circle cx="40" cy="40" r="24" fill="#0d1117"/>
+    </svg>
+
+    <h1>Base Wallet Tracker</h1>
+    <p>Check your onchain activity on the Base network</p>
+
+    <input 
+      id="walletInput" 
+      type="text" 
+      placeholder="Enter wallet address (0x...)" 
+    />
+    <button onclick="checkWallet()">Check Wallet</button>
+
+    <div id="result" class="result-box">
+      <p>Your wallet stats will appear here...</p>
+    </div>
+
+    <footer style="margin-top: 25px; font-size: 13px; opacity: 0.7;">
+      Built on 
+      <a href="https://base.org" target="_blank" style="color: #3ba0ff; text-decoration: none;">Base</a> 
+      • Powered by Blockscout API
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
